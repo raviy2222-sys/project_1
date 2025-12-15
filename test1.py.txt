@@ -1,0 +1,3 @@
+print("sql")
+print("java")
+print("Linux")
